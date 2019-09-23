@@ -1,6 +1,6 @@
 请 Ctrl+D 收藏本页最新地址发布页，避免丢失
 
-最新动态域名：https://sdd59.com/
+最新动态域名：https://een38.com/
 
 域名收藏页：https://een58.com/
 
